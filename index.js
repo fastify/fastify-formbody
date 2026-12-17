@@ -27,7 +27,7 @@ function fastifyFormbody (fastify, options, next) {
 }
 
 module.exports = fp(fastifyFormbody, {
-  fastify: '5.x',
+  fastify: '6.x',
   name: '@fastify/formbody'
 })
 module.exports.default = fastifyFormbody
